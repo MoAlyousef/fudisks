@@ -1,0 +1,16 @@
+[package]
+name = "fudisks"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.85"
+description = " High-level wrapper for the udisks2 crate"
+readme = "README.md"
+license = "MIT"
+repository = "https://github.com/MoAlyousef/fudisks"
+keywords = ["udisks", "udisks2", "manipulating-disk", "storage"]
+categories = ["api-bindings", "hardware-support", "os::linux-apis"]
+
+[dependencies]
+futures-util = "0.3"
+tokio = { version = "1", features = ["rt-multi-thread", "macros", "time", "sync"] }
+udisks2 = "0.3"
